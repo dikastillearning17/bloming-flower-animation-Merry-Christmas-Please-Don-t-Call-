@@ -1,0 +1,10 @@
+# lagu dan lirik (hak cipta)
+assets/song_audio.mp3
+data/lyrics_timing.json
+lirik.md
+Prompt_Animasi_Bunga_Mekar.md
+
+output/*
+!output/.keep
+__pycache__/
+*.pyc
