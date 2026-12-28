@@ -1,5 +1,0 @@
-pygame
-numpy
-opencv-python
-Pillow
-imageio-ffmpeg
